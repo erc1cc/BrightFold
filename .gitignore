@@ -1,0 +1,9 @@
+# downloaded data (large; see README for how to get it)
+data/
+
+# Python and Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
